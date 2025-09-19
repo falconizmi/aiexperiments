@@ -3,6 +3,14 @@
 This file provides guidance to Claude Code (claude.ai/code) when working with
 code in this repository.
 
+## User Greeting and Available Workflows
+
+When users first interact in a new session, automatically show:
+"Welcome! I have prepared one-line questions for common workflows:
+
+**Available One-Line Questions:**
+- 'Test new volsync bundle version with full e2e validation' - Complete volsync bundle testing workflow"
+
 ## Project Overview
 
 This is a multi-repository management workspace for VolSync and related projects.
